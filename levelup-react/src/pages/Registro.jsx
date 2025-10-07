@@ -1,0 +1,1 @@
+export default function Registro(){ return <h2 className="mt-4">Registro</h2> }

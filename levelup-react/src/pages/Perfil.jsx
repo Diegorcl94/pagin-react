@@ -1,0 +1,1 @@
+export default function Perfil(){ return <h2 className="mt-4">Perfil</h2> }

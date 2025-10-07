@@ -1,0 +1,1 @@
+export default function Soporte(){ return <h2 className="mt-4">Soporte</h2> }

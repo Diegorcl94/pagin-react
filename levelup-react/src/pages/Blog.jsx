@@ -1,0 +1,1 @@
+export default function Blog(){ return <h2 className="mt-4">Blog</h2> }

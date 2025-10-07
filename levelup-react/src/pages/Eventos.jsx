@@ -1,0 +1,1 @@
+export default function Eventos(){ return <h2 className="mt-4">Eventos</h2> }

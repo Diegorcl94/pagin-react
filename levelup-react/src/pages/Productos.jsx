@@ -1,0 +1,1 @@
+export default function Productos(){ return <h2 className="mt-4">Catálogo</h2> }

@@ -1,0 +1,1 @@
+export default function Login(){ return <h2 className="mt-4">Ingresar</h2> }

@@ -1,0 +1,1 @@
+export default function Carrito(){ return <h2 className="mt-4">Carrito</h2> }
